@@ -1,7 +1,5 @@
-# MLN131 Study Space V4 – Hiểu sâu
+# MLN131 V5 – Giáo trình + bài giảng
 
-15 slot, 48 đề mục, diễn giải theo bài giảng, nội dung chi tiết có thể mở rộng, ví dụ minh họa. Không quiz.
+Cập nhật 6 đề mục Slot 13 từ trang in 214–228 của giáo trình PDF 2021 trong RAR. PDF scan có số trang PDF = trang in - 3. Các mục còn lại giữ V4, chưa đối chiếu toàn bộ giáo trình. PDF gốc được tích hợp để đọc tại mỗi slot. Không quiz.
 
-Deploy Vercel: Framework Other, root ./, không build/install, không biến môi trường. Giữ thư mục .git nếu cập nhật repo cũ. Tiến độ dùng cùng khóa localStorage V3.
-
-Nguồn: PowerPoint Visual theo 15 slot (đã sắp theo Excel ở bản trước). Số slide tham chiếu theo bản Visual. Các đoạn diễn giải và ví dụ là phần biên soạn bổ sung, không phải nguyên văn. Chỉ trích xuất chữ, không tái tạo đầy đủ sơ đồ/hình ảnh hoặc giáo trình PDF. Các mốc lịch sử và chính sách được giữ theo tài liệu môn học.
+Deploy Vercel: Other, root ./, không build, không API. Giữ .git khi cập nhật.
